@@ -1,0 +1,47 @@
+Package: fwas
+Title: Fidelity-Weighted Adaptive Stringency
+Version: 0.1.0
+Authors@R:
+    person("Muhammad Ayhan", "Murtaza",
+           email = "author@nmu.edu.pk",
+           role  = c("aut", "cre"),
+           comment = c(ORCID = ""))
+Description: Implements the FWAS (Fidelity-Weighted Adaptive Stringency) framework
+    for deriving empirically calibrated, decision-theoretically optimal significance
+    thresholds in biomedical research. The package solves the full integral-based
+    Field Equation (Murtaza 2026) via 40-point Gauss-Hermite quadrature and bisection
+    root-finding, estimates the Empirical Prior Plausibility Model (EPPM) via
+    deconvolution likelihood, computes measurement fidelity via Wright path-tracing
+    on a causal DAG, and derives robust thresholds via joint-posterior Monte Carlo.
+License: GPL-3
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.1
+Depends:
+    R (>= 4.2.0)
+Imports:
+    stats,
+    methods,
+    igraph (>= 1.5.0),
+    survival (>= 3.5.0),
+    lme4 (>= 1.1.35),
+    Matrix
+Suggests:
+    RBesT,
+    mice (>= 3.14.0),
+    rstan,
+    ggplot2 (>= 3.4.0),
+    shiny (>= 1.7.0),
+    bslib (>= 0.5.0),
+    DT,
+    plotly,
+    shinyWidgets,
+    testthat (>= 3.0.0),
+    knitr,
+    rmarkdown,
+    parallel
+Config/testthat/edition: 3
+VignetteBuilder: knitr
+URL: https://github.com/fwas-pkg/fwas
+BugReports: https://github.com/fwas-pkg/fwas/issues
